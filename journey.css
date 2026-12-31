@@ -1,0 +1,54 @@
+#detail{padding:0 clamp(14px,3vw,26px) 22px;max-height:90dvh;overscroll-behavior:contain;border-radius:8px 20px 20px 8px;scroll-padding-top:115px}
+#detail:has(#journalBio){width:min(94%,700px)}
+#detail>.heading{position:sticky;top:0;isolation:isolate;background:var(--bg);padding:12px 0;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 12px;border-bottom:1px solid var(--line);z-index:8}
+#detail>.heading:before{position:absolute;content:"";inset:-1px -30px 0;background:var(--bg);z-index:-1}
+#detail #title{display:flex;gap:12px;align-items:center;margin:0;line-height:1.4;font-size:clamp(19px,4.6vw,26px)}
+#detail .close{height:42px;width:42px;display:grid;place-items:center;line-height:1}
+#detail .jLogo{width:42px;height:42px;border-radius:50%;margin:0;outline:1px dashed var(--accent);outline-offset:2px}
+#detail:has(#journalBio)>.heading{margin:0;border:0}
+.jTabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--wash);padding:4px;gap:3px;border-radius:13px}
+.jTabs button,.jGo{border-radius:9px;min-height:44px;padding:7px 4px;font-size:15px;font-weight:bold;line-height:1.4}
+.jTabs button[aria-pressed=true],.jGo{color:white;background:var(--a);box-shadow:0 2px 6px #42235730}
+#journalBio{max-width:610px;margin:auto}
+#journalBio [hidden]{display:none}
+.jIntro{text-align:center;margin:24px auto 30px}
+.jIntro small{font:italic 15px Georgia;letter-spacing:2px;color:var(--accent)}
+.jIntro h3{font:700 29px/1.6 Journal,Georgia,serif;margin:6px 0 0}
+.jIntro svg{display:block;width:160px;margin:-4px auto 10px;fill:none;stroke:var(--accent);stroke-width:1.6}
+#journalBio p,.jPrompt p{font-size:16px;line-height:1.9;margin:6px 0;color:var(--muted)}
+.jTrail{position:relative;padding-inline-start:46px}
+.jTrail:before{content:'';position:absolute;inset-inline-start:17px;top:32px;bottom:65px;border-inline-start:2px dashed var(--accent);opacity:.55}
+.jTrail article,.jFeature{position:relative;border:1px solid var(--line);background:var(--bg);border-radius:4px 18px 18px 5px;box-shadow:3px 4px 0 var(--wash);margin-bottom:26px;padding:20px}
+.jTrail article:before{content:'';width:74px;height:18px;position:absolute;inset-inline-start:calc(50% - 37px);top:-9px;transform:rotate(-4deg);background:#ad8dc85e}
+.jTrail article:nth-child(even):before{transform:rotate(5deg)}
+.jTrail i{position:absolute;inset-inline-start:-47px;top:18px;border:1.5px solid var(--accent);background:var(--bg);border-radius:50% 46% 53% 46%;display:grid;place-items:center;width:36px;height:36px;color:var(--accent);font:italic 18px Georgia}
+[dir=rtl] .jTrail i{left:auto;right:-47px}
+.jTrail article:last-child i{background:var(--a);color:white}
+.jTrail small{display:flex;align-items:center;gap:7px;color:var(--accent);font-size:14px;font-weight:bold}
+#journalBio h4{font-size:19px;margin:7px 0 0;line-height:1.5}
+.jTrail .tags{margin:14px 0 0;gap:6px}
+.jTrail .tags bdi{font-size:14px;background:var(--wash);padding:4px 10px;border-radius:6px}
+.jLink,.jBack,.processJump{color:var(--accent);font-weight:bold;padding:7px 0;text-align:start}
+.jBack{grid-column:1/-1;font-size:15px}
+.jPrompt,#journalBio blockquote{padding:14px 16px;margin:12px 0;background:var(--wash);border-inline-start:3px solid var(--accent);border-radius:9px;line-height:1.75}
+.jStep{display:grid;grid-template-columns:62px minmax(0,1fr);gap:15px;border-bottom:1px dashed var(--line);padding:18px 0}
+.jStep i{font:italic bold 48px Georgia;color:var(--accent)}
+@supports(-webkit-text-stroke:1px black){.jStep i{-webkit-text-stroke:1.4px var(--accent);color:transparent}}
+.jStep h4,.jFeature h4,.jFeature svg{color:var(--accent)}
+.jStep summary{font-weight:bold;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;color:var(--accent);font-size:15px;line-height:1.7;padding:9px 11px}
+.jStep summary::-webkit-details-marker{display:none}
+.jStep summary:after{content:'＋';font-size:19px}
+.jStep details[open] summary:after{content:'−'}
+.jStep details{background:var(--bg);border:1px solid var(--line);border-radius:10px;margin-top:12px}
+.jStep details>div{padding:13px;background:var(--hero);line-height:1.8}
+.jGo{padding:8px 14px;margin-top:6px}
+.jFeature svg{width:30px;height:30px}
+#skills .paper{margin:0;display:flex;flex-direction:column;padding:22px 16px}
+#skills .paper p{font-size:16px;overflow-wrap:anywhere}
+#skills .paper i{display:flex;justify-content:space-between}
+#skills .paper svg{width:26px;height:26px}
+#skills .paper p:last-of-type{margin-bottom:14px}
+#skills .jLink{margin-top:auto;font-size:15px;border-top:1px solid var(--line);padding-top:13px}
+.processJump{display:block;margin:26px auto 0;border-bottom:1px dashed var(--accent)}
+@media(max-width:520px){#detail{width:94%;max-height:92dvh}#detail>.heading{padding:10px 0 8px}.jTrail article,.jFeature{padding:17px 13px}.jStep{grid-template-columns:44px minmax(0,1fr);gap:10px}.jStep i{font-size:35px;margin-top:5px}.jTabs button{font-size:14px}.jIntro h3{font-size:25px}.jStep details[open]{margin-inline-start:-54px}.jTrail .tags bdi{padding:4px 7px}.jBack{padding:3px 0 5px}.jIntro{margin:20px auto 22px}}
+@media(prefers-reduced-motion:no-preference){body:not(.still) #journalBio>div[id]:not([hidden]){animation:jFade .28s ease-out}@keyframes jFade{from{opacity:.3;transform:translateY(6px)}}}

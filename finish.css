@@ -1,0 +1,65 @@
+#lab.metro .routePick{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#lab.metro .routePick label{display:flex;align-items:center;gap:8px;flex:1 1 185px;margin:0}
+#lab.metro select{flex:1;min-width:0;width:0;font-size:16px;min-height:44px}
+#lab.metro .routePick label:first-of-type select{border:2px solid var(--route)}
+.routeNo{display:inline-grid;place-items:center;background:var(--route);font:700 15px Arial;width:30px;height:30px;color:white;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #20162f22}
+.routeNo{color:var(--inkOnLine)}
+.routes button{min-height:46px;border:1px solid transparent;gap:8px;font-size:16px}
+.routeLabel{display:flex;align-items:center;gap:9px;font-weight:bold}
+.routes em{opacity:1;box-shadow:inset 0 0 0 1px #0001}
+.routes button[aria-pressed=true],.metro .season-metrics button[aria-pressed=true],.metro .season-pages button[aria-pressed=true],.metro .stops button[aria-pressed=true]{background:color-mix(in srgb,var(--route) 12%,var(--bg));border-color:var(--route);color:var(--ink);box-shadow:inset 0 -2px var(--route)}
+.routes b,.metro .season-metrics b{color:var(--ink)}
+.routes button:hover:not([aria-pressed=true]){background:var(--wash)}
+.metro .stops{display:grid;gap:0;padding-inline-start:6px}
+.metro .stops button{display:flex;position:relative;align-items:center;gap:12px;text-align:start;border-radius:9px;border-color:transparent;padding:8px;min-height:48px;font-size:16px}
+.metro .stops button:before{content:'';position:absolute;inset-inline-start:21px;top:-2px;bottom:-2px;background:var(--route);width:4px}
+.metro .stops button:first-child:before{top:50%}
+.metro .stops button:last-child:before{bottom:50%}
+#lab.metro .stops small{z-index:1;flex:none;display:grid;place-items:center;background:var(--bg);border:3px solid var(--route);width:30px;height:30px;border-radius:50%;color:var(--ink);font-weight:bold}
+.metro .stops button[aria-pressed=true]{font-weight:bold}
+.metro .stops button:hover{background:var(--wash)}
+.dots{margin-inline-start:auto;display:flex;gap:4px}
+.dots .routeNo{width:22px;height:22px;font-size:14px}
+.stationInfo{border-inline-start:5px solid var(--route);padding:11px 15px;border-radius:8px;background:color-mix(in srgb,var(--route) 11%,var(--bg));margin:15px 0;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+.transfer,.transfer button{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.transfer{width:100%;font-size:15px}
+.transfer button{border-radius:24px;background:var(--bg);padding:6px 10px;border:1px solid var(--line)}
+#lab .season-pages button,.season-pages button,.tabs button,.filters button,#lab .season-metrics button,.booknav .btn{min-height:44px}
+body :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.routes button{grid-template-columns:minmax(0,1fr) auto;gap:5px;padding:7px 9px}.routes i{height:10px}.routes .routeNo{width:25px;height:25px}#lab.metro .routePick label:nth-of-type(2){flex-basis:100%}#detail select{font-size:16px}#detail .tabs{flex-wrap:wrap}#detail .tabs button{flex:1;padding:6px;font-size:14px}.jPrompt p{line-height:1.65}#detail .casebook article{padding:15px}.reach a,.reach button{min-height:44px}}
+#skills .papers{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 25px}
+#skills .paper{padding:25px clamp(16px,2vw,27px) 14px}
+.skillTitle{display:flex;align-items:center;gap:12px}
+#skills .skillTitle h3{font:700 23px/1.5 Journal,Georgia,serif;margin:0}
+#skills .skillTitle span{display:grid;place-items:center;background:var(--wash);color:var(--accent);width:46px;height:46px;border-radius:45% 53% 41% 57%;transform:rotate(-5deg)}
+#skills .skillTitle i{margin-inline-start:auto;color:var(--accent);font-size:23px}
+#skills .paper p{display:block;border:0;line-height:1.9;margin:12px 0}
+#skills .paper p:before{content:none}
+.skillList{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.skillList bdi{font-size:14px;background:var(--hero);padding:3px 9px;border-radius:6px;color:var(--ink)}
+#skills .paper .jLink{min-height:45px;border-top:1px dashed var(--line);padding:10px 0 4px}
+.keyResult{display:flex;align-items:center;gap:5px 14px;flex-wrap:wrap;margin:12px 0 4px}
+.keyResult b{font:italic bold 30px Georgia;color:var(--accent)}
+.keyResult span{font-size:16px;font-weight:bold}
+.casebook .try{display:block;line-height:1.9}
+@media(max-width:710px){#skills .papers{grid-template-columns:minmax(0,1fr)}#skills .paper{padding:19px 15px 10px}.skillList{margin-bottom:12px}.keyResult b{font-size:26px}}
+@media(prefers-reduced-motion:no-preference){body:not(.still) .compare em{animation:barMark .3s ease-out;transform-origin:left}html[dir=rtl] body:not(.still) .compare em{transform-origin:right}@keyframes barMark{from{transform:scaleX(.78);opacity:.6}}}
+#detail>.heading:before{inset:-1px calc(-1 * clamp(14px,3vw,26px)) 0}
+#detail{overflow-x:hidden}
+#detail .heading>*{min-width:0}
+#detail .close{min-width:42px}
+#detail .casebook,#detail .tags,#detail .compare button,#detail .season-metrics button{overflow-wrap:anywhere}
+#detail .routes button em{animation:none}
+#detail .stationInfo span{font-size:15px}
+#detail .metro .routePick select{direction:inherit}
+@media(max-width:380px){#detail .season-pages button{font-size:14px}#detail .season-key{font-size:14px}.jTrail .tags bdi{max-width:100%;overflow-wrap:anywhere}#detail .jTabs button{font-size:14px}#detail .tabs button{min-width:72px}.jStep summary{padding-inline:8px}}
+html[dir=rtl] #skills .skillTitle i{margin-left:0;margin-right:auto}
+
+#detail .sourceNote{--dot:#36825e;margin:12px 0 20px;padding:12px 16px;background:var(--hero);border-inline-start:3px solid var(--accent);border-radius:9px 13px 8px 12px;color:var(--ink);font-size:15px;line-height:1.75}
+#detail .sourceNote.hybrid{--dot:#ce8127}
+#detail .sourceNote.practice{--dot:var(--accent)}
+#detail .sourceNote div{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;color:var(--accent)}
+#detail .sourceNote span{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-size:13px;border:1px solid var(--line);background:var(--bg);padding:1px 10px;border-radius:20px}
+#detail .sourceNote span:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
+#detail .sourceNote p{margin:6px 0 2px;font:inherit;color:inherit}
+#detail .sourceNote small{color:var(--muted);font-size:13px}

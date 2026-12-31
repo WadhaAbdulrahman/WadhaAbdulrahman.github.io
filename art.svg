@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460">
+<defs>
+<linearGradient id="front" x2=".7" y2="1"><stop stop-color="#f8efff"/><stop offset=".2" stop-color="#dcc5ff"/><stop offset=".6" stop-color="#b691ec"/><stop offset="1" stop-color="#7741c0"/></linearGradient>
+<linearGradient id="side" x2=".33" y2="1"><stop stop-color="#ccabff"/><stop offset=".5" stop-color="#8d54df"/><stop offset="1" stop-color="#5824a1"/></linearGradient>
+<linearGradient id="lid" x2=".9" y2=".5"><stop stop-color="#fff"/><stop offset="1" stop-color="#d4b5ff"/></linearGradient>
+<linearGradient id="glow" x2="1" y2="0"><stop stop-color="#ffffff" stop-opacity=".1"/><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="#ffffff" stop-opacity=".2"/></linearGradient>
+<radialGradient id="shadow"><stop stop-color="#7841c6" stop-opacity=".42"/><stop offset="1" stop-color="#9468de" stop-opacity="0"/></radialGradient>
+<path id="star" d="M0 -17 Q1 -1 15 0 Q1 1 0 17 Q-1 1 -15 0 Q-1 -1 0 -17" fill="#8b5bcb"/>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" stroke="#966ad5" fill="none" opacity=".26"/></pattern>
+<radialGradient id="mask"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="fade"><ellipse cx="310" cy="229" rx="308" ry="229" fill="url(#mask)"/></mask>
+</defs>
+<rect width="620" height="460" fill="url(#grid)" mask="url(#fade)"/>
+<ellipse cx="310" cy="356" rx="251" ry="68" fill="url(#shadow)" transform="rotate(-9 310 356)"/>
+<g fill="none" stroke="#af8be5"><ellipse cx="306" cy="247" rx="286" ry="105" transform="rotate(-23 306 247)" stroke-dasharray="4 6"/><ellipse cx="310" cy="236" rx="277" ry="119" transform="rotate(16 310 236)" opacity=".52"/></g>
+<use href="#star" x="194" y="84"/><use href="#star" x="542" y="306"/><use href="#star" transform="translate(84 302) scale(.65)"/>
+<g transform="translate(132 285)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M0 0L53 15v86l-53 -16Z" fill="url(#front)"/>
+<path d="M53 15L87 -3v86l-34 18Z" fill="url(#side)"/>
+<path d="M0 0l34 -18 53 15 -34 18Z" fill="url(#lid)"/>
+<path d="M5 6l44 13v76l-44 -13Z" stroke="url(#glow)" fill="none"/>
+<path d="M57 18l26 -14v75l-26 14Z" stroke="url(#glow)" fill="none"/>
+</g>
+<g transform="translate(224 209)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M0 0L53 15v147l-53 -16Z" fill="url(#front)"/>
+<path d="M53 15L87 -3v147l-34 18Z" fill="url(#side)"/>
+<path d="M0 0l34 -18 53 15 -34 18Z" fill="url(#lid)"/>
+<path d="M5 6l44 13v137l-44 -13Z" stroke="url(#glow)" fill="none"/>
+<path d="M57 18l26 -14v136l-26 14Z" stroke="url(#glow)" fill="none"/>
+</g>
+<g transform="translate(316 142)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M0 0L53 15v199l-53 -16Z" fill="url(#front)"/>
+<path d="M53 15L87 -3v199l-34 18Z" fill="url(#side)"/>
+<path d="M0 0l34 -18 53 15 -34 18Z" fill="url(#lid)"/>
+<path d="M5 6l44 13v189l-44 -13Z" stroke="url(#glow)" fill="none"/>
+<path d="M57 18l26 -14v188l-26 14Z" stroke="url(#glow)" fill="none"/>
+</g>
+<g transform="translate(408 47)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round">
+<path d="M0 0L53 15v279l-53 -16Z" fill="url(#front)"/>
+<path d="M53 15L87 -3v279l-34 18Z" fill="url(#side)"/>
+<path d="M0 0l34 -18 53 15 -34 18Z" fill="url(#lid)"/>
+<path d="M5 6l44 13v269l-44 -13Z" stroke="url(#glow)" fill="none"/>
+<path d="M57 18l26 -14v268l-26 14Z" stroke="url(#glow)" fill="none"/>
+</g>
+<g fill="none" stroke-linecap="round"><path d="M70 360C138 356 138 274 211 273S278 307 334 245S418 244 469 179Q498 136 536 110" stroke="#fff" stroke-width="9"/><path d="M70 360C138 356 138 274 211 273S278 307 334 245S418 244 469 179Q498 136 536 110" stroke="#7341bc" stroke-width="4"/></g>
+<g stroke="white" stroke-width="4" fill="#8653cd"><circle cx="211" cy="273" r="8"/><circle cx="334" cy="245" r="8"/><circle cx="469" cy="179" r="8"/><circle cx="536" cy="110" r="9"/></g>
+<g transform="translate(117 177) rotate(-18)"><circle r="50" fill="url(#shadow)" cy="12"/><g stroke-width="20" fill="none"><circle r="34" stroke="#9160d4" cy="6"/><circle r="34" stroke="#c8a6fa"/><circle r="34" stroke="#8350cc" stroke-dasharray="85 130"/><circle r="34" stroke="#f8eeff" stroke-dasharray="51 166" transform="rotate(151)"/></g></g>
+<circle cx="525" cy="374" r="8" fill="url(#front)"/><circle cx="287" cy="102" r="6" fill="url(#side)"/><circle cx="63" cy="208" r="5" fill="#be95ef"/>
+</svg>
